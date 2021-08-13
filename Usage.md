@@ -6,7 +6,7 @@ TODO: Add images
 In this page, we will learn how to use Pacilfess.
 
 If you are the server admin, read the following.  
-If you are a server member, feel free to skip to [User Guide](#user-guide)
+If you are a server member, feel free to skip to [User Guide](#user-guide).
 
 ***
 
