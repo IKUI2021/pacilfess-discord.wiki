@@ -33,26 +33,26 @@ After you're done with it, you may use `p!listConfig` to list the server's confi
 
 ### Commands
 All administrative commands is in `/fessmin`.
-- `delete`: Deletes a confession.
-  This command will **not** strike and mute the user, if you want to strike and mute them, use `mute`.
+- `delete`: Deletes a confession.  
+  This command will **not** strike and mute the user, if you want to strike and mute them, use `mute`.  
   Required param:  
   - link  
     Link to confession that will be deleted.
 
-- `unmute`: Unmutes a user.
+- `unmute`: Unmutes a user.  
   Required param:  
   - user  
     User to be unmuted.
 
-- `mute`: Deletes a confession, then strikes the user and mutes them.
-  This command will strike and mute the owner of the confession, if you only want to remove their message, use `delete`.
+- `mute`: Deletes a confession, then strikes the user and mutes them.  
+  This command will strike and mute the owner of the confession, if you only want to remove their message, use `delete`.  
   Required param:  
   - link  
     Link to confession that will be deleted.  
   - severity: `low`, `medium`, `severe`  
     The severity of the strike.
 
-- `muteid`: Strikes the user and mutes them based on identifier.
+- `muteid`: Strikes the user and mutes them based on identifier.  
   Required param:  
   - id  
     The unique identifier of the user.  
@@ -72,7 +72,7 @@ All administrative commands is in `/fessmin`.
     Link to an image. Any other file type will error out.
   
   <p align="center"><img src="https://d.rorre.xyz/np99FACQr/rt0TfbtL2c.gif"/></p>
-- `/delete`: Deletes a confess from the last 5 minutes.
+- `/delete`: Deletes a confess from the last 5 minutes.  
   Default behavior is to delete the latest confess, however you may override with `link` param.  
   Optional param:
   - link  
